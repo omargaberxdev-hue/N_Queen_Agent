@@ -1,0 +1,3 @@
+- [strategies.md](strategies.md): backtracking, conflict bookkeeping, repair
+- [construction.md](construction.md): closed-form placement that works for most n
+- [facts.md](facts.md): which n are solvable, known solution counts
